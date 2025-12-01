@@ -51,3 +51,5 @@ https://www.stellar-app.net/es/how-it-works
 
 - Main Spanish landing:  
   https://www.stellar-app.net/es
+
+For more details, visit the official platform: https://www.stellar-app.net
